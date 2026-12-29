@@ -1,0 +1,205 @@
+{
+  "release": "fresh replacement",
+  "app": "Aangan Form",
+  "checks": {
+    "model_pass": 18,
+    "browser_assertions_pass": 29,
+    "browser": "Chromium with production-style security headers",
+    "pdf_pages": 1
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "c89ae6a9c363b437befd4538f916997f36b4e00bfe3acc539343f8c362269cd9",
+      "bytes": 39
+    },
+    {
+      "path": "README.md",
+      "sha256": "2360d91eaeeb039461db7e2aafe7b70c0093318602b3fb9c049746aeaf12e1ef",
+      "bytes": 3355
+    },
+    {
+      "path": "build.mjs",
+      "sha256": "f7d6c7184285cd214b76b05433d7ce391f61aa72138d84008e0f9c12c73c3fcf",
+      "bytes": 1215
+    },
+    {
+      "path": "docs/brief.png",
+      "sha256": "ba6bc1db83850589d936a1e64e30133621070fb1e07bc57a8ef0cf32fde26fd2",
+      "bytes": 141390
+    },
+    {
+      "path": "docs/home.png",
+      "sha256": "9250d4d840fb4bd129c2d4ab76416665c2c1af7d9bfe8a836e45b93bb72972fe",
+      "bytes": 439699
+    },
+    {
+      "path": "docs/mobile.png",
+      "sha256": "f31e99e030844998bc9c4b28307232db8a1e9d49c9e35f1cde33b51d79e147f2",
+      "bytes": 326235
+    },
+    {
+      "path": "docs/project.png",
+      "sha256": "3c3e1c6aa01390dad5846e1da7e5e865b993b24937cd797f4d024210d19d706b",
+      "bytes": 131254
+    },
+    {
+      "path": "docs/sample-brief.pdf",
+      "sha256": "e0b291ad99df5ed916eaaadd90a86cb3e007b0a7698295debf1c3636d6e0e48b",
+      "bytes": 31025
+    },
+    {
+      "path": "package.json",
+      "sha256": "0d2e7aa00b0f4c897f3cafc038dd17cae1e7b64cd087f46106334420ec68692f",
+      "bytes": 211
+    },
+    {
+      "path": "public/assets/aangan.svg",
+      "sha256": "d32c103c6b0ea75a16726469fb7858a71dfa929b662af194f4240f25be5b35a1",
+      "bytes": 349
+    },
+    {
+      "path": "public/assets/hero.svg",
+      "sha256": "3999235861560518e5d6bdaa48be92753d48b5c6675ab33fcb49b79e124db58c",
+      "bytes": 3465
+    },
+    {
+      "path": "public/assets/icon-192.png",
+      "sha256": "837b6e955ae459578040e24839c368f3763c52a5748af0f157d38c563b5a97c5",
+      "bytes": 1081
+    },
+    {
+      "path": "public/assets/icon-512.png",
+      "sha256": "a5ede8468258539d1c12308cf05c4166788ff6e38bc1a80d593ff0e64e4aa059",
+      "bytes": 3048
+    },
+    {
+      "path": "public/assets/kitchen.svg",
+      "sha256": "23bc7e60393bb6c18a9a97a5ca155fe56fad336e14ff8630feef2195bc9a31aa",
+      "bytes": 2581
+    },
+    {
+      "path": "public/assets/living.svg",
+      "sha256": "03e4a2b7f31c69f6634acce1d9a54335f7626c6259b2e524cb0969595a563a02",
+      "bytes": 2082
+    },
+    {
+      "path": "public/assets/study.svg",
+      "sha256": "92151fcc959bf4f02ac42c58f3d0570e53bd2f458e863b6c2bd3413aad4f7a1d",
+      "bytes": 2409
+    },
+    {
+      "path": "public/assets/vestibule.svg",
+      "sha256": "913a074c1052fa9bab9e97ae44518d8dc3a9d69fb049b3c211bfcb4fd6a0d1b4",
+      "bytes": 2127
+    },
+    {
+      "path": "public/index.html",
+      "sha256": "694535f6b6e75fb61ae356e9ba8d91caff0e72a4fd3a6d1d4cded0ad391fad82",
+      "bytes": 7216
+    },
+    {
+      "path": "public/manifest.webmanifest",
+      "sha256": "3c78d2d15babff98119e3e92c7bc69d937489367930fa5ad383cb918041602d1",
+      "bytes": 370
+    },
+    {
+      "path": "public/styles.css",
+      "sha256": "8c1ea81c811633ad64e711f8503410fa16e6d84437e6a4ffa759a09feb7ecc1a",
+      "bytes": 8135
+    },
+    {
+      "path": "src/app.mjs",
+      "sha256": "a3e4cff20d8881563be1cfd14652801afe02e083841368282520bf2603fabf5c",
+      "bytes": 3994
+    },
+    {
+      "path": "src/model.mjs",
+      "sha256": "76cd9b38cce939a32c55d30cb3f75f043ae321b8919a469c98621850c429edef",
+      "bytes": 4056
+    },
+    {
+      "path": "tests/browser.py",
+      "sha256": "2ec11215ac8f6d6f600abd904caee2133b7aeb784e688d319d28acbe3466c38e",
+      "bytes": 4058
+    },
+    {
+      "path": "tests/model.test.mjs",
+      "sha256": "057a73eeecded4f9f20fa6b2e2c3582e07d741be7bb42efd896111607922a6fe",
+      "bytes": 1625
+    },
+    {
+      "path": "tests/previews.py",
+      "sha256": "8be87b056648a29b7f2f15e71c3c6416968d0f54f709f111112729842a2baf6d",
+      "bytes": 1539
+    },
+    {
+      "path": "tests/serve.py",
+      "sha256": "d3073ad1fbdef9067a2cc397eb0617f596286b18b3c4b8d3decc6afd2e040189",
+      "bytes": 461
+    },
+    {
+      "path": "vercel.json",
+      "sha256": "c026da823006be61ec44a3b099449a36fc72cb5ca3551c5e1697bfa89f9b80e5",
+      "bytes": 521
+    }
+  ],
+  "build_assets": [
+    {
+      "path": "assets/aangan.svg",
+      "sha256": "d32c103c6b0ea75a16726469fb7858a71dfa929b662af194f4240f25be5b35a1"
+    },
+    {
+      "path": "assets/hero.svg",
+      "sha256": "3999235861560518e5d6bdaa48be92753d48b5c6675ab33fcb49b79e124db58c"
+    },
+    {
+      "path": "assets/icon-192.png",
+      "sha256": "837b6e955ae459578040e24839c368f3763c52a5748af0f157d38c563b5a97c5"
+    },
+    {
+      "path": "assets/icon-512.png",
+      "sha256": "a5ede8468258539d1c12308cf05c4166788ff6e38bc1a80d593ff0e64e4aa059"
+    },
+    {
+      "path": "assets/kitchen.svg",
+      "sha256": "23bc7e60393bb6c18a9a97a5ca155fe56fad336e14ff8630feef2195bc9a31aa"
+    },
+    {
+      "path": "assets/living.svg",
+      "sha256": "03e4a2b7f31c69f6634acce1d9a54335f7626c6259b2e524cb0969595a563a02"
+    },
+    {
+      "path": "assets/study.svg",
+      "sha256": "92151fcc959bf4f02ac42c58f3d0570e53bd2f458e863b6c2bd3413aad4f7a1d"
+    },
+    {
+      "path": "assets/vestibule.svg",
+      "sha256": "913a074c1052fa9bab9e97ae44518d8dc3a9d69fb049b3c211bfcb4fd6a0d1b4"
+    },
+    {
+      "path": "index.html",
+      "sha256": "694535f6b6e75fb61ae356e9ba8d91caff0e72a4fd3a6d1d4cded0ad391fad82"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "3c78d2d15babff98119e3e92c7bc69d937489367930fa5ad383cb918041602d1"
+    },
+    {
+      "path": "src/app.mjs",
+      "sha256": "a3e4cff20d8881563be1cfd14652801afe02e083841368282520bf2603fabf5c"
+    },
+    {
+      "path": "src/model.mjs",
+      "sha256": "76cd9b38cce939a32c55d30cb3f75f043ae321b8919a469c98621850c429edef"
+    },
+    {
+      "path": "styles.css",
+      "sha256": "8c1ea81c811633ad64e711f8503410fa16e6d84437e6a4ffa759a09feb7ecc1a"
+    },
+    {
+      "path": "sw.js",
+      "sha256": "caf68918e309e98bef1c80b2aed3bd45de4030e1e73d1f4fcfa56ef72542dc2c"
+    }
+  ]
+}
