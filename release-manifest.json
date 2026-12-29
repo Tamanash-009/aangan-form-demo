@@ -1,5 +1,5 @@
 {
-  "release": "fresh replacement",
+  "release": "public portfolio source",
   "app": "Aangan Form",
   "checks": {
     "model_pass": 18,
@@ -15,8 +15,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "2360d91eaeeb039461db7e2aafe7b70c0093318602b3fb9c049746aeaf12e1ef",
-      "bytes": 3355
+      "sha256": "698badb55aa1bb014e74dc720c601b9f436171391e946582b8d57c0dcdbca873",
+      "bytes": 3441
     },
     {
       "path": "build.mjs",
@@ -201,5 +201,6 @@
       "path": "sw.js",
       "sha256": "caf68918e309e98bef1c80b2aed3bd45de4030e1e73d1f4fcfa56ef72542dc2c"
     }
-  ]
+  ],
+  "live_demo": "https://aangan-form-demo.vercel.app/"
 }

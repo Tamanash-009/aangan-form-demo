@@ -4,6 +4,8 @@
 
 Aangan Form explores how an independent design practice could present its approach online without a generic template or a forced lead-capture funnel. The design is editorial, warm and restrained, with original vector room illustrations and a useful local planning workflow.
 
+**[Open the live demo](https://aangan-form-demo.vercel.app/)** · Fictional design showcase · No lead transmission
+
 ## Design collection
 
 - The slow morning room — living
@@ -44,7 +46,7 @@ Responsive layout and browser-native modal dialogues support keyboard navigation
 
 18 automated model tests cover filter behavior, area limits, priority checks, budget choices, notes length and escaping. 29 real Chromium assertions pass with deployed-style security headers. A repeatable real browser test script is included (`tests/browser.py`). It checks filter/dialog actions, valid and invalid brief generation, a real Markdown download, PDF output, mobile layouts, menu navigation and offline use. Start `python tests/serve.py 8094` after building, then run `python tests/browser.py` with the CHROMIUM_PATH environment variable set to the actual executable. A one-page A4 example PDF is included in docs.
 
-This is a technical and visual portfolio concept, not a real business or professional interior design service. No client, delivered project, booked enquiry, payment or guaranteed result is represented. This replacement archive is not byte-identical to the prior temporary source. Public deployment and physical-device PWA installation are separate verification steps.
+This is a technical and visual portfolio concept, not a real business or professional interior design service. No client, delivered project, booked enquiry, payment or guaranteed result is represented. The public static deployment is a personal, non-commercial showcase. Physical-device PWA installation is a separate verification step.
 
 ## Screenshots
 
