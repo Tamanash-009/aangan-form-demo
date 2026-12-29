@@ -6,6 +6,24 @@ Aangan Form explores how an independent design practice could present its approa
 
 **[Open the live demo](https://aangan-form-demo.vercel.app/)** · Fictional design showcase · No lead transmission
 
+## App preview
+
+Original studio illustration, design study and private room brief. These are rendered by Chromium from the local app, with fictional example data.
+
+![Actual desktop landing page with original room illustrations](docs/home.png)
+
+| Design study | Private room brief | Mobile layout |
+| --- | --- | --- |
+| ![Project detail opened](docs/project.png) | ![Generated room planning brief](docs/brief.png) | ![Phone-width website](docs/mobile.png) |
+
+## Who it is for and why it matters
+
+- **Homeowners and renters** exploring room priorities before approaching a designer.
+- **Independent design studios** looking for inspiration for a portfolio that combines editorial project presentation with a useful planning workflow.
+- **Design and frontend developers** studying accessible, responsive interactions without a backend or lead-capture service.
+
+A room brief helps clarify the use of a space, the available area, indicative budget and priorities before a conversation. The gallery gives a concrete starting point; the brief remains on the visitor's device and can be shared by choice.
+
 ## Design collection
 
 - The slow morning room — living
@@ -33,12 +51,20 @@ Open http://localhost:8094. For static hosting, build and serve the `dist` direc
 
 ## Architecture
 
+```mermaid
+flowchart TD
+    A[Visitor] --> B[Gallery and project dialogs]
+    B --> C[Room brief form]
+    C --> D[src/model.mjs validates input]
+    D --> E[In-memory brief preview]
+    E --> F[Markdown download]
+    E --> G[Browser print or PDF]
+    H[build.mjs] --> I[Static dist and assets]
+    I --> J[Service worker caches app shell]
+    J --> B
 ```
-public/index.html, styles.css, assets/  → editorial presentation
-src/model.mjs                           → project filtering + validated briefs
-src/app.mjs                             → dialogs + private Markdown download/print
-build.mjs                               → dist/ + service worker
-```
+
+`src/app.mjs` renders the gallery, dialogs and export controls. `src/model.mjs` owns filtering, validation and Markdown formatting. `build.mjs` copies the site and creates the offline cache shell. No submitted brief leaves the browser.
 
 Responsive layout and browser-native modal dialogues support keyboard navigation. The offline shell and images are cached after an initial online visit. The form is deliberately volatile and no notebook or lead is stored. Markdown output escapes potentially active markup. No backend or AI service is required.
 
@@ -47,16 +73,3 @@ Responsive layout and browser-native modal dialogues support keyboard navigation
 18 automated model tests cover filter behavior, area limits, priority checks, budget choices, notes length and escaping. 29 real Chromium assertions pass with deployed-style security headers. A repeatable real browser test script is included (`tests/browser.py`). It checks filter/dialog actions, valid and invalid brief generation, a real Markdown download, PDF output, mobile layouts, menu navigation and offline use. Start `python tests/serve.py 8094` after building, then run `python tests/browser.py` with the CHROMIUM_PATH environment variable set to the actual executable. A one-page A4 example PDF is included in docs.
 
 This is a technical and visual portfolio concept, not a real business or professional interior design service. No client, delivered project, booked enquiry, payment or guaranteed result is represented. The public static deployment is a personal, non-commercial showcase. Physical-device PWA installation is a separate verification step.
-
-## Screenshots
-
-Original studio illustration, design study and private room brief. These are rendered by Chromium from the local app, with fictional example data.
-
-![Home](docs/home.png)
-
-![Project](docs/project.png)
-
-![Brief](docs/brief.png)
-
-![Mobile](docs/mobile.png)
-
